@@ -398,26 +398,23 @@
     </style>
 </head>
 <body>
-    <!-- Фоновые эффекты -->
     <div class="bg-gradient"></div>
     <div class="blob blob-1"></div>
     <div class="blob blob-2"></div>
     <div class="blob blob-3"></div>
 
-    <!-- Навигация -->
     <nav>
         <div class="container">
             <div class="logo">Глибус</div>
             <ul class="nav-links">
                 <li><a href="#about">О проекте</a></li>
                 <li><a href="#features">Особенности</a></li>
-                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#project">Проект</a></li> 
                 <li><a href="#contact">Контакты</a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero -->
     <header class="hero">
         <div class="container">
             <h1>
@@ -438,7 +435,6 @@
         </div>
     </header>
 
-    <!-- О проекте -->
     <section id="about">
         <div class="container">
             <h2 class="section-title reveal">О проекте</h2>
@@ -472,7 +468,6 @@
         </div>
     </section>
 
-    <!-- Особенности -->
     <section id="features">
         <div class="container">
             <h2 class="section-title reveal">Как это работает</h2>
@@ -494,23 +489,51 @@
         </div>
     </section>
 
-    <!-- Навыки -->
-    <section id="skills">
+    <section id="project">
         <div class="container">
-            <h2 class="section-title reveal">Навыки и технологии</h2>
-            <p class="section-subtitle reveal">Инструменты, с помощью которых создаётся проект.</p>
-            <div class="skills-grid reveal">
-                <div class="skill"><span class="skill-dot"></span>Roblox Studio</div>
-                <div class="skill"><span class="skill-dot"></span>Lua / Luau</div>
-                <div class="skill"><span class="skill-dot"></span>UI дизайн</div>
-                <div class="skill"><span class="skill-dot"></span>Инклюзивный дизайн</div>
-                <div class="skill"><span class="skill-dot"></span>Сенсорная доступность</div>
-                <div class="skill"><span class="skill-dot"></span>GitHub</div>
+            <h2 class="section-title reveal">Проект</h2>
+            <p class="section-subtitle reveal">Почему я это делаю, как это выглядит и о чём вообще игра.</p>
+            
+            <div class="card reveal" style="margin-bottom: 32px; padding: 40px;">
+                <h3 style="margin-bottom: 16px; font-size: 1.5rem;">Почему я это делаю</h3>
+                <p style="font-size: 1.1rem; line-height: 1.8;">
+                    Я замечал, что в Роблоксе много игр, которые пугают детей с РАС. Резкие звуки, мигающие экраны, таймеры, которые давят, и агрессивные другие игроки. 
+                    <br><br>
+                    Я решил сделать «Глибус» место, где можно просто спокойно ходить, учиться новому без стресса и не бояться ошибиться. Здесь нет врагов. Ошибка это не провал, а мягкая подсказка от Дэйва.
+                </p>
+            </div>
+
+            <h3 class="reveal" style="margin-bottom: 24px; text-align: center; font-size: 1.5rem;">Как это выглядит в игре</h3>
+            <div class="cards reveal" style="margin-bottom: 32px;">
+                <div class="card" style="padding: 0; overflow: hidden; cursor: pointer;" onclick="window.open('Glav1.PNG', '_blank')">
+                    <img src="Glav1.PNG" alt="Класс с Дэйвом" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 16px;">
+                        <p style="color: var(--text); font-weight: 600;">Первый урок</p>
+                        <p style="font-size: 0.9rem;">Дэйв задает вопросы.</p>
+                    </div>
+                </div>
+                <div class="card" style="padding: 0; overflow: hidden; cursor: pointer;" onclick="window.open('Glav2.PNG', '_blank')">
+                    <img src="Glav2.PNG" alt="Улица города" style="width: 100%; height: 200px; object-fit: cover;">
+                    <div style="padding: 16px;">
+                        <p style="color: var(--text); font-weight: 600;">Прогулка по городу</p>
+                        <p style="font-size: 0.9rem;">Никаких резких звуков и ярких вспышек.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card reveal" style="padding: 40px;">
+                <h3 style="margin-bottom: 16px; font-size: 1.5rem;">О чём игра</h3>
+                <p style="margin-bottom: 16px;">«Глибус» - ваша игра, ваш выбор.</p>
+                <ul style="list-style-type: none; padding-left: 0; color: var(--muted);">
+                    <li style="margin-bottom: 12px; display: flex; gap: 10px;"><span style="color: var(--grad3);"></span> <b>Дэйв</b> ваш личный ИИ-компаньон, который всегда рядом и помогает.</li>
+                    <li style="margin-bottom: 12px; display: flex; gap: 10px;"><span style="color: var(--grad3);"></span> <b>Вопросы и загадки</b> про эмоции, фрукты, цвета и простые бытовые вещи.</li>
+                    <li style="margin-bottom: 12px; display: flex; gap: 10px;"><span style="color: var(--grad3);"></span> <b>Сенсорная безопасность</b> спокойный свет, приглушенные звуки, никаких миганий.</li>
+                    <li style="display: flex; gap: 10px;"><span style="color: var(--grad3);"></span> <b>Свобода</b> можно ходить где угодно и делать что угодно в своем темпе.</li>
+                </ul>
             </div>
         </div>
     </section>
 
-    <!-- Контакты -->
     <section id="contact">
         <div class="container">
             <div class="contact-box reveal">
